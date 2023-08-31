@@ -4,4 +4,8 @@ This still runs on git and doesn't require us to write any code. Still open sour
 
 It works on very simple links: [[Link test]]
 
-Edit: I'm checking out how editing works? Do we still get source control though?
+Tables also work:
+
+|Header 1|Header 2|
+|--------|---------|
+|Cell 1|Cell 2|
